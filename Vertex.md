@@ -2,7 +2,7 @@
 Import it like this:
 ```go
 import (
-    "github.com/dimkauzh/vertex/"
+    "github.com/dimkauzh/vertex"
 )
 ```
 ## Functions
