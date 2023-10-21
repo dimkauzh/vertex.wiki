@@ -2,7 +2,7 @@
 Import it like this:
 ```go
 import (
-  "github.com/dimkauzh/webzen/src/entity"
+  "github.com/dimkauzh/vertex/src/window"
 )
 ```
 ## Structs
