@@ -5,13 +5,20 @@ import (
   "github.com/dimkauzh/vertex/src/window"
 )
 ```
+
+## Variables
+```go
+const True int = 1
+const False int = 0
+```
+
 ## Structs
 ```go
 type Window struct {
-  window *glfw.Window
-  width  int
-  height int
-  title  string
+  Window *glfw.Window
+  Width  int
+  Height int
+  Title  string
 }
 ```
 
@@ -20,4 +27,5 @@ type Window struct {
 func (w *Window) Loop() -> bool
 func (w *Window) Refresh()
 func NewWindow(width int, height int, title string) -> Window
+func NewCustomWindow(width, height int, title string, resizable int) -> Window
 ```
