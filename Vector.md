@@ -1,8 +1,8 @@
-# Api to draw module
+# Api to vector module
 Import it like this:
 ```go
 import (
-    "github.com/dimkauzh/vertex/src/draw"
+    "github.com/dimkauzh/vertex/src/vector"
 )
 ```
 ## Structs
