@@ -25,6 +25,7 @@ type Window struct {
 ## Functions
 ```go
 func (w *Window) Loop() -> bool
+// Deprecated: No longer needed because of the integration into the Loop() method
 func (w *Window) Refresh()
 func NewWindow(width int, height int, title string) -> Window
 func NewCustomWindow(width, height int, title string, resizable int) -> Window
