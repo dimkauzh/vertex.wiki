@@ -1,9 +1,10 @@
 # Api to event module
 Import it like this:
-
+```go
 import (
     "github.com/dimkauzh/vertex/src/event"
 )
+```
 
 ## Functions
 ```go
